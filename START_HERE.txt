@@ -1,0 +1,14 @@
+HISTORICAL SALES ANALYSIS - START HERE
+
+1. Extract this ZIP file.
+2. Open the extracted folder.
+3. Open main.py in VS Code, IDLE, or Notepad.
+4. Confirm DATA_PATH at the top of main.py.
+5. Open Command Prompt in this folder.
+6. Run:
+   pip install -r requirements.txt
+   python main.py
+
+Your CSV stays on your computer; copy it into the Dataset folder if you prefer,
+then change DATA_PATH in main.py to:
+Dataset\historical_sales_data.csv
